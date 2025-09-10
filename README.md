@@ -83,7 +83,7 @@ Laravel is accessible, powerful, and provides tools required for large, robust a
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/BelAnouar/E-LEARNING.git
+git clone https://github.com/amine77h/projectCp.git
 cd E-LEARNING
 ```
 
